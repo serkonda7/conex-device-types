@@ -11,7 +11,7 @@
   "packageManager": "bun@1.4.2",
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
-    "@serkonda7/conex-device-schema": "^0.2.0",
+    "@serkonda7/conex-device-schema": "^0.5.0",
     "@types/bun": "1.4.2",
     "lefthook": "^2.1.16",
     "typescript": "^7.0.2",

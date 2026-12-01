@@ -6,7 +6,7 @@
       "name": "conex-device-types",
       "devDependencies": {
         "@biomejs/biome": "2.5.15",
-        "@serkonda7/conex-device-schema": "^0.2.0",
+        "@serkonda7/conex-device-schema": "^0.5.0",
         "@types/bun": "1.4.2",
         "lefthook": "^2.1.16",
         "typescript": "^7.0.2",
@@ -33,7 +33,7 @@
 
     "@biomejs/cli-win32-x64": ["@biomejs/cli-win32-x64@2.5.15", "", { "os": "win32", "cpu": "x64" }, "sha512-yAzh4UqEImV6Hcy0zjUqNfJAsUhoD64FBQCdTG8Md/Z2wQeVP/ZmJ3XRYAs1g8J9fjTFyl2fCtc5FB5til47+g=="],
 
-    "@serkonda7/conex-device-schema": ["@serkonda7/conex-device-schema@0.2.0", "", { "dependencies": { "valibot": "~1.5.0" } }, "sha512-LMUMfytVw5Esq42/vNJLga1enDYUsNnjKc/4L6i0OxxWj+94CzzeI3C5XuriysID8e/KpBcDeKm9787ZeCvyqQ=="],
+    "@serkonda7/conex-device-schema": ["@serkonda7/conex-device-schema@0.5.0", "", { "dependencies": { "valibot": "~1.5.0" } }, "sha512-AX08d1vyJIwj0KueEydgkbDhhn6XflWIN8MShE89iaeSxWg4FVC8eTFVaRal6zRlBMwBqnMff3B71QIFNMN5Fg=="],
 
     "@types/bun": ["@types/bun@1.4.2", "", { "dependencies": { "bun-types": "1.4.2" } }, "sha512-GimotNn7+ZV0uVArItBbriZsR1oNf0+WTzPkdcFrzShI7k2norL0uzEaJT8T33dWr7O/c9ZDuAFQrctKCi72oQ=="],
 
